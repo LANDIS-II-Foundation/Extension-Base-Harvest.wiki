@@ -14,4 +14,5 @@
     * Added documentation for Patch-cutting priority
     * Edits from extension owner (Eric G.) from January 2015
 
-### Versions prior to 3.0 were originally stored in Google Code SVN. They were converted to GitHub in July 2015 and may be browsed [here](https://github.com/LANDIS-II-Foundation/Extensions-Disturbance/tree/master/base-harvest).
+### Versions prior to 3.0 
+Prior to version 3.0, the source code was committed to Google Code SVN. This repository was converted to GitHub in July 2015 and may be browsed [here](https://github.com/LANDIS-II-Foundation/Extensions-Disturbance/tree/master/base-harvest).
