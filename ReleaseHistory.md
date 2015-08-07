@@ -1,6 +1,6 @@
 ## Release History
 
-### Version 3.0 (alpha 1) -- August 2015
+### Version 3.0 (release candidate 1) -- August 2015
 * See release history for v1.1 of Library-Harvest-Mgmt for changes incorporated in this release
 * Updates to User Guide
     * Added documentation for PreSalvage and %Stands options
